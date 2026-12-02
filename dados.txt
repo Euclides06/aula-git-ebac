@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome:euclides da silva araujo
+-Profissão: gerente de restaurante
+-Cidade:santos
+-O que faz nas horas vaga:estudo,vou para academia, jogo video game  
+-Feedback sobre o curso Qualidade de Software: algumas coisas me confunde mas no momento esta tudo indo bem 
+-Feedback sobre a plataforma de estudo da EBAC: facil acesso 
 
 Obrigado!!!
 
